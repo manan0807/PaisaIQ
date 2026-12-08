@@ -1,0 +1,110 @@
+/*
+ * PaisaIQ Design System Tokens
+ * Clean, calm fintech aesthetic with light & dark mode support.
+ */
+
+:root {
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Surface & Background Colors (Light Mode) */
+  --bg-app: #f6f8fa;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f1f5f9;
+  --bg-surface-hover: #e2e8f0;
+  --bg-sidebar: #ffffff;
+
+  /* Text Colors */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Brand & Accent */
+  --brand-primary: #0f766e;
+  --brand-primary-hover: #0d655e;
+  --brand-primary-soft: rgba(15, 118, 110, 0.1);
+  --brand-secondary: #0369a1;
+
+  /* Semantic Status Colors */
+  --status-success: #15803d;
+  --status-success-soft: rgba(21, 128, 61, 0.12);
+  --status-warning: #b45309;
+  --status-warning-soft: rgba(180, 83, 9, 0.12);
+  --status-danger: #b91c1c;
+  --status-danger-soft: rgba(185, 28, 28, 0.12);
+  --status-info: #0369a1;
+  --status-info-soft: rgba(3, 105, 161, 0.12);
+
+  /* Borders & Dividers */
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Elevation & Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.12);
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Layout Dimensions */
+  --sidebar-width: 248px;
+  --topbar-height: 60px;
+  --bottom-nav-height: 64px;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme='dark'] {
+  --bg-app: #0b1117;
+  --bg-surface: #111821;
+  --bg-surface-subtle: #19222d;
+  --bg-surface-hover: #222e3d;
+  --bg-sidebar: #0f161f;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0f172a;
+
+  --brand-primary: #14b8a6;
+  --brand-primary-hover: #2dd4bf;
+  --brand-primary-soft: rgba(20, 184, 166, 0.15);
+  --brand-secondary: #38bdf8;
+
+  --status-success: #4ade80;
+  --status-success-soft: rgba(74, 222, 128, 0.15);
+  --status-warning: #fbbf24;
+  --status-warning-soft: rgba(251, 191, 36, 0.15);
+  --status-danger: #f87171;
+  --status-danger-soft: rgba(248, 113, 113, 0.15);
+  --status-info: #38bdf8;
+  --status-info-soft: rgba(56, 189, 248, 0.15);
+
+  --border-subtle: #1e293b;
+  --border-strong: #334155;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.55);
+}
